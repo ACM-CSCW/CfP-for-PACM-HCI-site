@@ -44,7 +44,7 @@ During submission, authors will provide a brief statement explaining how their p
 The journal follows [ACM Policy on authorship and the use of AI](https://www.acm.org/publications/policies/new-acm-policy-on-authorship). In addition, please note:
 
 * The methods section of a paper in most cases should include a reflection on ethics of the research.  
-* Please do not submit sensitive human-subjects data to third-party AI services that retain, store, or use the submitted content beyond the immediate interaction (unless participants explicitly consented to such use).  
+* Please do not submit sensitive human-subjects data to third-party AI services that retain, store, or use the submitted content beyond the immediate interaction (unless participants explicitly consented to such use). Editors reserve the right to request more information about your IRB approval or equivalent human subjects research approval.
 * A citation is a moral claim that the reference exists and supports the point it is used to support. Fake or incorrect citations will result in paper rejection and possible further sanctions.
 
 Submitting extremely low quality work, whether AI or human authored, will result in the authors’ future submissions receiving additional scrutiny for possible desk rejection.
@@ -134,7 +134,7 @@ Please include alt text for all figures.
 
 ### **COVER LETTER**
 
-When you submit your paper, the system will ask for your cover letter. The cover letter must include three statements, each clearly labeled:
+When you submit your paper, the system will ask for your cover letter. The cover letter should be anonymized. It must include three statements, each clearly labeled:
 
 1. SCOPE STATEMENT: Please read the SCOPE section above carefully, and make sure your paper is in our scope. Notably, papers must include interaction among multiple humans supported or facilitated by computing technology to be CSCW. In your cover letter, please answer these two questions (1-2 sentences each):  
    1. How does your work build upon 1\) prior CSCW work, or 2\) work that CSCW typically concerns itself with?  
