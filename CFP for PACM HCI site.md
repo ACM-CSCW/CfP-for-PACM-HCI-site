@@ -41,7 +41,7 @@ During submission, authors will provide a brief statement explaining how their p
 
 ### **ETHICS AND THE USE OF AI**
 
-The journal follows [ACM Policy on authorship and the use of AI](https://www.acm.org/publications/policies/new-acm-policy-on-authorship). In addition, please note:
+The journal follows the [ACM Policy on authorship and the use of AI](https://www.acm.org/publications/policies/new-acm-policy-on-authorship). In addition, please note:
 
 * The methods section of a paper in most cases should include a reflection on ethics of the research.  
 * Please do not submit sensitive human-subjects data to third-party AI services that retain, store, or use the submitted content beyond the immediate interaction (unless participants explicitly consented to such use). Editors reserve the right to request more information about your IRB approval or equivalent human subjects research approval.
@@ -65,7 +65,6 @@ Submissions to PACM HCI/CSCW are divided into tracks by primary research method.
 * Mixed Methods — Track Editors: Sarita Schoenebeck (University of Michigan) & Kate Starbird (University of Washington)  
 * Design and Theory — Track Editor: Fabiano Pinatti (University of Oslo)  
 * Systems — Track Editor: Michael Bernstein (Stanford University), and Katharina Reinecke (University of Washington)
-
 		  
 [Authors should choose the track that best fits their work.](https://docs.google.com/document/d/1DzI-QQ8cGRrj2LoXsUD9yYgkhsAekXgvRxHlEqyZmtQ/edit?tab=t.0) Track editors will also consider the problem domain and other aspects of the paper when selecting reviewers. Tracks are not firm boundaries; Associate Editors (AEs) may work across them as their expertise allows.  
 Your paper may be moved to a different track based on staffing availability. Whichever track takes responsibility for your paper, we will find an Associate Editor and reviewers well qualified to review the work. Authors should also review [this “pre-flight” document](https://docs.google.com/document/d/1IkVxLDVKu4iV8YdiEBa6uKOPZERL1s6RFpxt1vUEkgc/edit?tab=t.0) sourced from the track editors which covers common questions and issues.
@@ -142,7 +141,19 @@ When you submit your paper, the system will ask for your cover letter. The cover
 2. SUBMISSION HISTORY: Has this work previously been submitted to another venue? Name the venue(s), and provide one to four bullet points explaining how the submission has now been improved since the last submission. Important: make sure to not compromise anonymization in how you answer this question. Please do not include full reviews.  
 3. Please note if you have a conflict of interest with the editors-in-chief or track editors (see above), according to the [ACM Conflict of interest policy](https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.acm.org%2Fpublications%2Fpolicies%2Fconflict-of-interest&data=05%7C02%7Canthony.pinter%40colorado.edu%7Cfa31b396ddb44956924308de8f597e56%7C3ded8b1b070d462982e4c0b019f46057%7C1%7C0%7C639105811702643924%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=bbaXX8nEKyi8MQM44yvh8JhJKW%2FtU3XkJJn4WIbe0Hc%3D&reserved=0).
 
-### Authors and reviewers must follow the [ACM Policy on Authorship](https://www.acm.org/publications/policies/new-acm-policy-on-authorship). Please check the latest version of the policy for guidance on issues like use of AI.
+### **REQUIRED SECTIONS**
+
+**Generative AI Usage Statement**
+
+As mentioned above, CSCW follows the [ACM Policy on authorship and the use of AI](https://www.acm.org/publications/policies/new-acm-policy-on-authorship). All CSCW papers must contain a section called "Generative AI Usage Statement." It should reflect on **both** AI's use in writing (authoring, editing, etc.) as well as in any of following areas identified by ACM: 
+
+> When using Artificial Intelligence to conduct research, including the design and methodology of the research project, creation and selection of data sources, designing experiments, generation and collection of data, coding, implementing models, running simulations, data analysis, testing, validating results, deploying software, archiving data and code for reproducibility, or any other aspects of the research lifecycle that are directly relevant to the conclusions of the research underlying the Work, the specific use(s) of AI tools must be described in detail in the methods section of the Work. This includes the creation of artifacts that are directly relevant to the conclusions of the research, such as code, datasets, and charts or figures that rely on the AI tools.
+
+[Borrowing from FAccT](https://facctconference.org/2027/authorguide.html), CSCW requires that: 
+
+>Disclosures should include details of the precise usage (model version and nature of task) and, where applicable, the extent of human review and/or validation of the approach. For example: “Claude Sonnet 5 was used to identify relevant literature followed by human verification of every paper and claim,” “Gemini 3.5 Flash was used to code a subset of the interviews based on a human-constructed codebook; that output was audited by two human reviewers and integrated into the qualitative analysis,” or “GPT 5.6 Sol was used as a brainstorming tool to generate ideas for the discussion section; all authors then discussed the AI generated suggestions and incorporated the model’s framing and recommendations.” Authors should err on the side of disclosure where there is uncertainty.
+
+If you did not use generative AI in the research or in the paper, you must still include this section. Where to put the section is left to authors, though it may be best placed in either the Methods or at the end of the paper. Papers without this section will be returned to authors.
 
 ### **DECISIONS AND DEADLINES**
 
