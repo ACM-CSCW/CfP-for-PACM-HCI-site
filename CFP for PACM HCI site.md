@@ -135,7 +135,7 @@ Please include alt text for all figures.
 
 When you submit your paper, the system will ask for your cover letter. The cover letter should be anonymized. It must include three statements, each clearly labeled:
 
-1. SCOPE STATEMENT: Please read the SCOPE section above carefully, and make sure your paper is in our scope. Notably, papers must include interaction among multiple humans supported or facilitated by computing technology to be CSCW. In your cover letter, please answer these two questions (1-2 sentences each):  
+1. SCOPE STATEMENT: Please read the SCOPE section above carefully, and make sure your paper is in our scope. In your cover letter, please answer these two questions (1-2 sentences each):  
    1. How does your work build upon 1\) prior CSCW work, or 2\) work that CSCW typically concerns itself with?  
    2. How are the results of your work useful for thinking about the design of computing technologies to support collaborative work or social interactions?  
 2. SUBMISSION HISTORY: Has this work previously been submitted to another venue? Name the venue(s), and provide one to four bullet points explaining how the submission has now been improved since the last submission. Important: make sure to not compromise anonymization in how you answer this question. Please do not include full reviews.  
@@ -145,7 +145,7 @@ When you submit your paper, the system will ask for your cover letter. The cover
 
 **Generative AI Usage Statement**
 
-As mentioned above, CSCW follows the [ACM Policy on authorship and the use of AI](https://www.acm.org/publications/policies/new-acm-policy-on-authorship). All CSCW papers must contain a section called "Generative AI Usage Statement." It should reflect on **both** AI's use in writing (authoring, editing, etc.) as well as in any of following areas identified by ACM: 
+As mentioned above, CSCW follows the [ACM Policy on authorship and the use of AI](https://www.acm.org/publications/policies/new-acm-policy-on-authorship). All CSCW papers must contain a section called "Generative AI Usage Statement." It should reflect on **both** AI's use in writing (authoring, editing, etc.) as well as in any of the following areas identified by ACM: 
 
 > When using Artificial Intelligence to conduct research, including the design and methodology of the research project, creation and selection of data sources, designing experiments, generation and collection of data, coding, implementing models, running simulations, data analysis, testing, validating results, deploying software, archiving data and code for reproducibility, or any other aspects of the research lifecycle that are directly relevant to the conclusions of the research underlying the Work, the specific use(s) of AI tools must be described in detail in the methods section of the Work. This includes the creation of artifacts that are directly relevant to the conclusions of the research, such as code, datasets, and charts or figures that rely on the AI tools.
 
