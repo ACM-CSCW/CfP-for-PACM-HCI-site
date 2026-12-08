@@ -44,7 +44,7 @@ During submission, authors will provide a brief statement explaining how their p
 The journal follows the [ACM Policy on authorship and the use of AI](https://www.acm.org/publications/policies/new-acm-policy-on-authorship). In addition, please note:
 
 * The methods section of a paper in most cases should include a reflection on ethics of the research.  
-* Please do not submit sensitive human-subjects data to third-party AI services that retain, store, or use the submitted content beyond the immediate interaction (unless participants explicitly consented to such use). Editors reserve the right to request more information about your IRB approval or equivalent human subjects research approval.
+* Do not submit sensitive human-subjects data to third-party AI services that retain, store, or use the submitted content beyond the immediate interaction (unless participants explicitly consented to such use); unless there is a strong rationale for doing so, papers will be desk rejected. Editors also reserve the right to request more information about your IRB approval or equivalent human subjects research approval.
 * A citation is a moral claim that the reference exists and supports the point it is used to support. Fake or incorrect citations will result in paper rejection and possible further sanctions.
 
 Submitting extremely low quality work, whether AI or human authored, will result in the authors’ future submissions receiving additional scrutiny for possible desk rejection.
