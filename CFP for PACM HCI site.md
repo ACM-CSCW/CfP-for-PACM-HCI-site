@@ -49,10 +49,6 @@ The journal follows the [ACM Policy on authorship and the use of AI](https://www
 
 Submitting extremely low quality work, whether AI or human authored, will result in the authors’ future submissions receiving additional scrutiny for possible desk rejection.
 
-### **QUESTIONS**
-
-Send queries about paper submissions to cscw-papers@acm.org.
-
 ## **SUBMISSIONS**
 
 ### **TRACKS**
