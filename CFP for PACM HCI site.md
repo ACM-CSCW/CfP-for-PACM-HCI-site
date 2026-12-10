@@ -181,7 +181,7 @@ Authors may consider submitting a video that illustrates their work as part of t
 
 This document [lives on Github](https://github.com/ACM-CSCW/CfP-for-PACM-HCI-site), where you can view its changes over time. This can be useful if you've read it before and are wondering what has changed.
 
-## **Track Editorial Board**
+## **TRACK EDITORIAL BOARD**
 
 - Tawfiq Ammari, Rutgers, The State University of New Jersey
 - Nazanin Andalibi, University of Michigan, Ann Arbor
@@ -231,7 +231,7 @@ This document [lives on Github](https://github.com/ACM-CSCW/CfP-for-PACM-HCI-sit
 - Troels Mønsted, University of Oslo
 - Matti Nelimarkka, University of Helsinki
 - Oded Nov, New York University
-- Kate Ringland, University​ of California, Santa Cruz​
+- Kate Ringland, University of California, Santa Cruz
 - Ji Youn Shin, University of Minnesota System
 - Pushpendra Singh, IIIT-Delhi
 - John Tang, Stanford University
