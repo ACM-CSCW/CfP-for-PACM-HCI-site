@@ -180,3 +180,73 @@ Authors may consider submitting a video that illustrates their work as part of t
 ## **GITHUB**
 
 This document [lives on Github](https://github.com/ACM-CSCW/CfP-for-PACM-HCI-site), where you can view its changes over time. This can be useful if you've read it before and are wondering what has changed.
+
+## **Track Editorial Board**
+
+- Tawfiq Ammari, Rutgers, The State University of New Jersey
+- Nazanin Andalibi, University of Michigan, Ann Arbor
+- Marianne Aubin Le Quéré, University of Illinois Urbana Champaign
+- Eric Baumer, University of Toronto
+- Rosanna Bellini, New York University
+- Andrew Berry, Northwestern University
+- Barry Brown, University of Copenhagen
+- Jed Brubaker, University of Colorado Boulder
+- Stevie Chancellor, University of Minnesota - Twin Cities
+- Priyank Chandra, University of Toronto
+- Parmit Chilana, Simon Fraser University
+- Henriette Cramer, PaperMoon
+- Sauvik Das, Carnegie Mellon University
+- Michael Ann DeVito, Northeastern University - Boston Campus
+- Dominic DiFranzo, Lehigh University
+- Casey Fiesler, University of Colorado Boulder
+- Ge Gao, University of Maryland, College Park
+- Sarah Gilbert, Cornell University
+- Diego Gomez-Zara, University of Notre Dame
+- Andrea Grover, University of Nebraska Omaha
+- Shion Guha, University of Toronto
+- Xinning Gui, Penn State University
+- Oliver Haimson, University of Michigan-Ann Arbor
+- Jean Hardy, Michigan State University
+- Benjamin Mako Hill, University of Washington
+- James Howison, University of Texas at Austin
+- Jeff Huang, Brown University
+- Julie Hui, University of Michigan-Ann Arbor
+- Aaron Jiang, Meta
+- Sunyoung Kim, Rutgers, The State University of New Jersey
+- Bart Knijnenburg, Clemson University
+- Marina Kogan, University of Utah
+- Yubo Kou, Penn State University
+- Priya Kumar, Pennsylvania State University
+- Hideaki Kuzuoka, University of Tokyo
+- Q. Vera Liao, University of Michigan
+- Zhicong Lu, George Mason University
+- Kai Lukoff, Santa Clara University
+- Kurt Luther, Virginia Tech
+- Megh Marathe, Simon Fraser University
+- Nora McDonald, George Mason University
+- Eleonora Mencarini, Fondazione Bruno Kessler
+- Maria Menendez-Blanco, Free University of Bozen-Bolzano
+- Danaé Metaxa, University of Pennsylvania
+- Andres Monroy-Hernandez, Princeton University
+- Troels Mønsted, University of Oslo
+- Matti Nelimarkka, University of Helsinki
+- Oded Nov, New York University
+- Kate Ringland, University​ of California, Santa Cruz​
+- Ji Youn Shin, University of Minnesota System
+- Pushpendra Singh, IIIT-Delhi
+- John Tang, Stanford University
+- Jacob Thebault-Spieker, University of Wisconsin-Madison
+- Matthieu Tixier, Université de Technologie de Troyes
+- Peter Tolmie, University of Siegen
+- Emily Tseng, University of Washington
+- Aditya Vashistha, Cornell University
+- Sukrit Venkatagiri, Swarthmore College
+- Nervo Xavier Verdezoto Dias, Cardiff University
+- Adriana Vivacqua, Universidade Federal do Rio de Janeiro
+- Amy Voida, University of Colorado Boulder
+- Hao-Chuan Wang, University of California Davis
+- Marisol Wong-Villacres, Escuela Superior Politecnica del Litoral
+- Paweł W. Woźniak, TU Wien
+- Susan Wyche, Michigan State University
+- Haiyi Zhu, Carnegie Mellon University
+- Yixin Zou, Max Planck Institute for Cyber Security and Privacy
