@@ -1,4 +1,5 @@
 # **CALL FOR PAPERS: Proceedings of the ACM HCI/CSCW**
+*This document [lives on Github](https://github.com/ACM-CSCW/CfP-for-PACM-HCI-site), where you can view its changes over time.*
 
 Editors-in-Chief: Amy Bruckman (Georgia Institute of Technology) and Eric Gilbert (University of Michigan)  
 Supervisory Chair: Fabiano Pinatti, University of Oslo
@@ -177,9 +178,6 @@ Authors may consider submitting a video that illustrates their work as part of t
 
 **Contact:** [cscw-papers@acm.org](https://cscw.acm.org/cscw-rolling@acm.org)  
 
-## **GITHUB**
-
-This document [lives on Github](https://github.com/ACM-CSCW/CfP-for-PACM-HCI-site), where you can view its changes over time. This can be useful if you've read it before and are wondering what has changed.
 
 ## **TRACK EDITORIAL BOARD**
 
