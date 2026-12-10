@@ -1,8 +1,8 @@
 # **CALL FOR PAPERS: Proceedings of the ACM HCI/CSCW**
 *This document [lives on Github](https://github.com/ACM-CSCW/CfP-for-PACM-HCI-site), where you can view its changes over time.*
 
-Editors-in-Chief: Amy Bruckman (Georgia Institute of Technology) and Eric Gilbert (University of Michigan)  
-Supervisory Chair: Fabiano Pinatti, University of Oslo
+**Editors-in-Chief:** Amy Bruckman (Georgia Institute of Technology) and Eric Gilbert (University of Michigan)  
+**Supervisory Chair:** Fabiano Pinatti, University of Oslo
 
 Submissions to PACM HCI/CSCW are accepted at any time. Submit to: [https\://mc.manuscriptcentral.com/pacmhci](https://mc.manuscriptcentral.com/pacmhci)
 
